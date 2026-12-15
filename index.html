@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Research Observatory — Protected Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+<div class="gate-wrap" id="gateWrap">
+  <div class="gate-card">
+    <div class="eyebrow"><span>AMU Poznań · Research Preview</span></div>
+    <h1>Protected <em>Observatory</em></h1>
+    <p>This working empirical dashboard and its underlying dataset are encrypted client-side (AES-256-GCM). Enter the shared access password to unlock.</p>
+    <form class="gate-form" id="gateForm" autocomplete="off">
+      <input type="password" id="gatePass" placeholder="Access password" aria-label="Access password" required>
+      <button class="btn primary" id="gateBtn" type="submit" style="justify-content:center;padding:11px 16px">Unlock Observatory →</button>
+      <div class="gate-err" id="gateErr" role="alert"></div>
+    </form>
+    <div class="gate-foot">
+      Client-side PBKDF2-SHA256 + AES-256-GCM · No plaintext data or password is stored in the repository · Session clears automatically when the tab closes.
+    </div>
+  </div>
+</div>
+
+<div id="appRoot" style="display:none"></div>
+
+<script src="./gate.js"></script>
+</body>
+</html>
