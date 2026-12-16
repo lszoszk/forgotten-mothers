@@ -13,7 +13,7 @@
 
   async function fetchVault() {
     if (cachedVaultBuf) return cachedVaultBuf;
-    const resp = await fetch("./vault.enc?v=3", { cache: "no-store" });
+    const resp = await fetch("./vault.enc?v=4", { cache: "no-store" });
     if (!resp.ok) throw new Error("Could not load encrypted vault (HTTP " + resp.status + ")");
     cachedVaultBuf = await resp.arrayBuffer();
     return cachedVaultBuf;
